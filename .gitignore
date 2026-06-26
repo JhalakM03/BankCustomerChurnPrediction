@@ -1,6 +1,9 @@
 #Environments
 venv
 
+#file
+notebooks/data/customer_churn_1M.csv
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
